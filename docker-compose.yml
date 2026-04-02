@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    volumes:
+      - .:/app
+    # As variáveis de ambiente locais serão lidas via gem 'dotenv' no arquivo .env
+    ports:
+      - "4567:4567"
+    command: ruby app.rb
