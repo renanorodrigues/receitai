@@ -44,9 +44,3 @@ get '/api/receitas/search' do
   end.to_json
 end
 
-if ENV['RACK_ENV'] != 'test' && ENV['BOT_TOKEN'] && !ENV['BOT_TOKEN'].empty?
-  require_relative 'bot/receitai_bot'
-  Thread.new do
-    ReceitaiBot.new(ENV['BOT_TOKEN']).run
-  end
-end

@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   api:
     build: .
@@ -8,4 +6,14 @@ services:
     # As variáveis de ambiente locais serão lidas via gem 'dotenv' no arquivo .env
     ports:
       - "4567:4567"
-    command: ruby app.rb
+    command: sh -c "bundle exec rake db:migrate && ruby app.rb"
+  bot:
+    container_name: receitai-bot
+    build: .
+    volumes:
+      - .:/app
+    depends_on:
+      - api
+    environment:
+      - API_HOST=http://api:4567
+    command: ruby bot/run.rb

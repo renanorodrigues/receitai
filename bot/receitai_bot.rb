@@ -6,8 +6,8 @@ require 'json'
 class ReceitaiBot
   def initialize(token)
     @token = token
-    # A API roda no mesmo ambiente pela porta 4567 do Sinatra
-    @api_host = "http://localhost:4567"
+    # A API é acessada pela variável de ambiente (ou localhost padrão)
+    @api_host = ENV['API_HOST'] || "http://localhost:4567"
   end
 
   def run

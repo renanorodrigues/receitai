@@ -12,6 +12,7 @@ gem 'tilt', '~> 2.0.0'
 
 # Need to properly parse json
 gem 'json'
+gem 'webrick'
 
 group :development, :test do
   gem 'dotenv'
