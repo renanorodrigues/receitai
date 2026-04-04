@@ -1,6 +1,8 @@
 # Receitai
 
 ## About
+<img width="707" height="402" alt="image" src="https://github.com/user-attachments/assets/c0f7b0e9-8656-4c33-ad79-22d1ede42c0c" />
+
 "Receitai" is a project created by Renan Oliveira. Its main purpose is to serve as a tool that uses a Telegram bot to save recipes as well as allow users to search for them.
 
 ## Stack Technology
